@@ -1,6 +1,6 @@
 # 💫 Hi 👋, I'm Md Wasirul
 
-🚀 **React Developer |  Full Stack Developer  | JavaScript • React • Node.js🚀 Next.js TypeScript Python Java**  
+🚀 **React Developer |  Full Stack Developer  | JavaScript • React • Node.js🚀  • Next.js  • TypeScript  • Python  • Java**  
 📍 India
 
 ---
